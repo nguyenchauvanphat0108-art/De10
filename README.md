@@ -73,4 +73,5 @@ HEADLESS=true dotnet test --no-build --logger "trx;LogFileName=test-results.trx"
   - `docs/ci-audit-checklist` (Thành viên 4): Cập nhật tài liệu nhóm, link CI badge và báo cáo thẩm định AI.
 - Toàn bộ 9 test case ban đầu (và 10 test case sau khi gộp nhánh data-driven) chạy xanh ổn định không dùng `Thread.Sleep`:
   - Minh chứng 3 lần chạy xanh: `screenshots/three_consecutive_green_runs.png`
-  - *(Bổ sung thêm ảnh GitHub PR đã merge & GitHub Actions CI XANH sau khi merge PR trên GitHub)*
+  - Minh chứng 3 Pull Request đã merge vào `main`: `screenshots/pr_merged.png`
+  - Minh chứng GitHub Actions `Automated Tests CI` chạy xanh: `screenshots/ci_green_actions.png`
