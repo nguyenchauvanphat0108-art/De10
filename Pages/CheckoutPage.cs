@@ -31,6 +31,8 @@ public class CheckoutPage : BasePage
 
     public string GetOverviewTitle() => GetText(_pageTitle);
 
+    public bool IsOverviewLoaded() => WaitUrlContains("checkout-step-two.html") && WaitVisible(_totalLabel).Displayed;
+
     public string GetTotalText() => GetText(_totalLabel);
 
     public void FinishCheckout()
@@ -41,6 +43,8 @@ public class CheckoutPage : BasePage
     }
 
     public string GetCompleteHeader() => GetText(_completeHeader);
+
+    public bool IsOrderComplete() => IsElementVisible(_completeHeader) && GetCompleteHeader().Equals("Thank you for your order!", StringComparison.Ordinal);
 
     public void BackToProducts()
     {
