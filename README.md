@@ -1,8 +1,8 @@
 # SauceDemo.Exam.De10 — Đề 10: Performance Glitch & Explicit Wait
 
-[![Automated Tests CI](https://github.com/<OWNER>/<REPO>/actions/workflows/tests.yml/badge.svg)](https://github.com/<OWNER>/<REPO>/actions/workflows/tests.yml)
+[![Automated Tests CI](https://github.com/nguyenchauvanphat0108-art/De10/actions/workflows/tests.yml/badge.svg)](https://github.com/nguyenchauvanphat0108-art/De10/actions/workflows/tests.yml)
 
-> **Lưu ý:** Thay `<OWNER>/<REPO>` bằng tên chủ sở hữu và repository GitHub của nhóm sau khi đẩy code lên GitHub.
+- **Repository GitHub Public:** https://github.com/nguyenchauvanphat0108-art/De10
 
 ## 1. Giới thiệu
 - **Môn học:** Kiểm thử nâng cao bằng AI (.NET) — FPT Polytechnic

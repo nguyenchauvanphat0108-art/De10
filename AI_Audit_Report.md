@@ -1,5 +1,8 @@
 # BÁO CÁO THẨM ĐỊNH AI (Y7) — ĐỀ 10: Kiểm thử Tài khoản Chậm (performance_glitch_user) & Tối ưu Chờ Tường minh
 
+[![Automated Tests CI](https://github.com/nguyenchauvanphat0108-art/De10/actions/workflows/tests.yml/badge.svg)](https://github.com/nguyenchauvanphat0108-art/De10/actions/workflows/tests.yml)
+
+- **Repository GitHub:** https://github.com/nguyenchauvanphat0108-art/De10
 - **Nhóm:** Nhóm Đề 10 (4 thành viên):
   - Thành viên 1 (Architect / POM): Nguyễn Châu Văn Phát - TB02274
   - Thành viên 2 (Automation & Explicit Wait): Cho Hoàng Hiếu Trung - TB02324
