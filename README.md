@@ -32,11 +32,11 @@ SauceDemo.Exam.De10/
 │   ├── InventoryPage.cs              # POM danh sách sản phẩm & sắp xếp
 │   ├── CartPage.cs                   # POM giỏ hàng
 │   └── CheckoutPage.cs               # POM luồng thanh toán
-├── TestData/performance_users.json   # 6 kịch bản Data-Driven (Login, Sort, AddToCart, Checkout)
+├── TestData/performance_users.json   # 7 kịch bản Data-Driven (Login, Sort, AddToCart, Checkout)
 ├── Tests/
 │   ├── BaseTest.cs                   # Khởi tạo WebDriver, log tiến trình, chụp ảnh khi FAIL
 │   ├── LegacyPerformanceWaitTests.cs # Kiểm thử performance_glitch_user & so sánh Stopwatch
-│   ├── PerformanceDataDrivenTests.cs # Chạy 6 kịch bản JSON qua [TestCaseSource]
+│   ├── PerformanceDataDrivenTests.cs # Chạy 7 kịch bản JSON qua [TestCaseSource]
 │   └── AI_Generated_Draft.cs         # Code AI đã được thẩm định & chuẩn hóa
 ├── AI_Audit_Report.md                # Báo cáo chọn lọc test case & bắt lỗi AI
 ├── appsettings.json                  # BaseUrl, Browser, Headless, TimeoutSeconds, WindowSize
@@ -66,7 +66,11 @@ dotnet test --no-build --logger "trx;LogFileName=test-results.trx" --results-dir
 HEADLESS=true dotnet test --no-build --logger "trx;LogFileName=test-results.trx" --results-directory ./TestResults
 ```
 
-## 4. Kết quả & Ảnh minh họa
-- Toàn bộ 9 test case chạy xanh ổn định **3 lần liên tiếp** không dùng `Thread.Sleep`:
+## 4. Quy trình Git Branch / Pull Request & Kết quả
+- **Quy trình phân nhánh nhóm:**
+  - `feat/checkout-summary-pom` (Thành viên 1 & 2): Bổ sung kiểm tra `IsOverviewLoaded()` / `IsOrderComplete()` và xác thực tổng tiền checkout trong POM.
+  - `test/performance-data-coverage` (Thành viên 3): Bổ sung kịch bản `Glitch_Sort_PriceLowToHigh` vào `TestData/performance_users.json`.
+  - `docs/ci-audit-checklist` (Thành viên 4): Cập nhật tài liệu nhóm, link CI badge và báo cáo thẩm định AI.
+- Toàn bộ 9 test case ban đầu (và 10 test case sau khi gộp nhánh data-driven) chạy xanh ổn định không dùng `Thread.Sleep`:
   - Minh chứng 3 lần chạy xanh: `screenshots/three_consecutive_green_runs.png`
-  - *(Bổ sung thêm ảnh GitHub PR đã merge & GitHub Actions CI XANH sau khi đẩy lên GitHub)*
+  - *(Bổ sung thêm ảnh GitHub PR đã merge & GitHub Actions CI XANH sau khi merge PR trên GitHub)*
