@@ -32,6 +32,14 @@
     "MaxAllowedSeconds": 18
   },
   {
+    "CaseName": "Glitch_Sort_PriceLowToHigh",
+    "Username": "performance_glitch_user",
+    "Password": "secret_sauce",
+    "Action": "Sort",
+    "SortValue": "lohi",
+    "MaxAllowedSeconds": 18
+  },
+  {
     "CaseName": "Glitch_AddToCart_Backpack",
     "Username": "performance_glitch_user",
     "Password": "secret_sauce",

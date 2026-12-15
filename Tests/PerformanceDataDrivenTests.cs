@@ -70,6 +70,7 @@ public class PerformanceDataDrivenTests : BaseTest
                 Assert.That(cartPage.IsLoaded(), Is.True);
                 cartPage.ProceedToCheckout();
                 checkoutPage.FillCustomerInfoAndContinue("Test", "User", "700000");
+                Assert.That(checkoutPage.GetTotalText(), Does.StartWith("Total: $"));
                 checkoutPage.FinishCheckout();
                 Assert.That(checkoutPage.GetCompleteHeader(), Is.EqualTo("Thank you for your order!"));
                 break;
