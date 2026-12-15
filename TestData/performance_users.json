@@ -1,0 +1,50 @@
+[
+  {
+    "CaseName": "Standard_Login_Fast",
+    "Username": "standard_user",
+    "Password": "secret_sauce",
+    "Action": "Login",
+    "SortValue": "",
+    "MaxAllowedSeconds": 10
+  },
+  {
+    "CaseName": "Glitch_Login_ExplicitWait",
+    "Username": "performance_glitch_user",
+    "Password": "secret_sauce",
+    "Action": "Login",
+    "SortValue": "",
+    "MaxAllowedSeconds": 15
+  },
+  {
+    "CaseName": "Standard_Sort_PriceLowToHigh",
+    "Username": "standard_user",
+    "Password": "secret_sauce",
+    "Action": "Sort",
+    "SortValue": "lohi",
+    "MaxAllowedSeconds": 10
+  },
+  {
+    "CaseName": "Glitch_Sort_PriceHighToLow",
+    "Username": "performance_glitch_user",
+    "Password": "secret_sauce",
+    "Action": "Sort",
+    "SortValue": "hilo",
+    "MaxAllowedSeconds": 18
+  },
+  {
+    "CaseName": "Glitch_AddToCart_Backpack",
+    "Username": "performance_glitch_user",
+    "Password": "secret_sauce",
+    "Action": "AddToCart",
+    "SortValue": "",
+    "MaxAllowedSeconds": 15
+  },
+  {
+    "CaseName": "Glitch_Checkout_CompleteOrder",
+    "Username": "performance_glitch_user",
+    "Password": "secret_sauce",
+    "Action": "Checkout",
+    "SortValue": "",
+    "MaxAllowedSeconds": 18
+  }
+]
