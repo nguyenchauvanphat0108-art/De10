@@ -1,7 +1,11 @@
 # BÁO CÁO THẨM ĐỊNH AI (Y7) — ĐỀ 10: Kiểm thử Tài khoản Chậm (performance_glitch_user) & Tối ưu Chờ Tường minh
 
-- **Nhóm:** Nhóm Đề 10 (4 thành viên)
-- **Thành viên phụ trách chính (M4):** Thành viên 4 (AI Audit, Git PR, CI/CD & Docs)
+- **Nhóm:** Nhóm Đề 10 (4 thành viên):
+  - Thành viên 1 (Architect / POM): Nguyễn Châu Văn Phát - TB02274
+  - Thành viên 2 (Automation & Explicit Wait): Cho Hoàng Hiếu Trung - TB02324
+  - Thành viên 3 (Data-Driven, Parallel & Report): Trần Phúc Thiên - TB02226
+  - Thành viên 4 (AI Audit, Git PR, CI/CD & Docs): Trần Phạm Hoàng Minh - TB02231
+- **Thành viên phụ trách chính (M4):** Trần Phạm Hoàng Minh - TB02231 (AI Audit, Git PR, CI/CD & Docs)
 - **Nguyên tắc:** *AI soạn, người duyệt — mọi locator và assertion đều phải đối chiếu trên trang thật `https://www.saucedemo.com/`.*
 
 ---

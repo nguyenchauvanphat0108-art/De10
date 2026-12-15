@@ -9,10 +9,10 @@
 - **Mã đề:** `DE-10` — Kiểm thử Tài khoản Chậm (`performance_glitch_user`) & Tối ưu Chờ Tường minh
 - **Hệ thống kiểm thử:** `https://www.saucedemo.com/`
 - **Thành viên nhóm (4 người):**
-  - Thành viên 1 (Architect / POM): *[Điền họ tên / MSSV]*
-  - Thành viên 2 (Automation & Explicit Wait): *[Điền họ tên / MSSV]*
-  - Thành viên 3 (Data-Driven, Parallel & Report): *[Điền họ tên / MSSV]*
-  - Thành viên 4 (AI Audit, Git PR, CI/CD & Docs): *[Điền họ tên / MSSV]*
+  - Thành viên 1 (Architect / POM): Nguyễn Châu Văn Phát - TB02274
+  - Thành viên 2 (Automation & Explicit Wait): Cho Hoàng Hiếu Trung - TB02324
+  - Thành viên 3 (Data-Driven, Parallel & Report): Trần Phúc Thiên - TB02226
+  - Thành viên 4 (AI Audit, Git PR, CI/CD & Docs): Trần Phạm Hoàng Minh - TB02231
 
 ## 2. Công nghệ & Kiến trúc
 - **.NET 8 / C#**
