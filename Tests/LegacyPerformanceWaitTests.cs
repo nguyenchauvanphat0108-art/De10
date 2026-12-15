@@ -67,9 +67,12 @@ public class LegacyPerformanceWaitTests : BaseTest
 
         cartPage.ProceedToCheckout();
         checkoutPage.FillCustomerInfoAndContinue("Nguyen", "Van A", "700000");
+        Assert.That(checkoutPage.IsOverviewLoaded(), Is.True, "Checkout overview page should load.");
         Assert.That(checkoutPage.GetOverviewTitle(), Is.EqualTo("Checkout: Overview"));
+        Assert.That(checkoutPage.GetTotalText(), Does.StartWith("Total: $"));
 
         checkoutPage.FinishCheckout();
+        Assert.That(checkoutPage.IsOrderComplete(), Is.True, "Order completion banner should be displayed.");
         Assert.That(checkoutPage.GetCompleteHeader(), Is.EqualTo("Thank you for your order!"));
         sw.Stop();
 
