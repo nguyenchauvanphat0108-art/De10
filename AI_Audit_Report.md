@@ -52,3 +52,8 @@ Hãy sinh danh sách các test case (gồm cả kịch bản Login, Sort, Add to
 - [x] 4. Assertion kiểm tra đúng nghiệp vụ thực tế (`Products`, danh sách giá sắp xếp, `Sauce Labs Backpack`, `Thank you for your order!`).
 - [x] 5. Không hardcode cấu hình/dữ liệu test (đã tách ra `appsettings.json` và `TestData/performance_users.json`).
 - [x] 6. Chạy xanh ổn định 3 lần liên tiếp ở local và Chrome headless CI.
+
+## 5. Quy trình GitHub PR & Kiểm chứng CI/CD
+- Repository công khai: https://github.com/nguyenchauvanphat0108-art/De10
+- Workflow CI (`.github/workflows/tests.yml`) tự động chạy khi `push` và `pull_request` vào `main` ở chế độ `HEADLESS=true` trên `ubuntu-latest`.
+- Các nhánh thành viên (`feat/checkout-summary-pom`, `test/performance-data-coverage`, `docs/ci-audit-checklist`) đều được kiểm tra build & test qua Pull Request trước khi merge vào `main`.
